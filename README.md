@@ -13,7 +13,6 @@ Olá! Me chamo Victor Ferreira, sou formado pela ETEC Fernando Prestes no Ensino
 
 ## 📚 Projetos e estudos
 🔸 *Bootcamp GFT Start #7 - Java☕*  
-🔸 [*Projeto ProWash - Lavagem Automotiva (Em Andamento)*](https://github.com/VictorDsFerreira/IndividualProject_Site_ProWash)  
 🔸 *Projeto RoomWise - Alocação automatica de aulas (Em Andamento)* (Privado)
 
 ## 📊 GitHub Stats

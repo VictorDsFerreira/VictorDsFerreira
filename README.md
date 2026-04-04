@@ -24,19 +24,12 @@ Olá! Me chamo Victor Ferreira, sou formado pela ETEC Fernando Prestes no Ensino
 
 ## 📚 Projetos e estudos
 🔸 *Projeto RoomWise - Alocação automatica de aulas (Em Andamento)* (Privado)
+
 🔸 *Bootcamp GFT Start #7 - Java☕*  
+
 🔸 *Scrum -  Framework ágil*
+
 🔸 *Kanban -  Framework ágil*
-
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=VictorDsFerreira&theme=darcula&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=VictorDsFerreira&theme=darcula&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=VictorDsFerreira&theme=darcula&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=VictorDsFerreira&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 
 ## 🔗 Conecte-se comigo
